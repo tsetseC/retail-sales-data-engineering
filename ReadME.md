@@ -271,7 +271,7 @@ Interested in:
 
 **GitHub:** https://github.com/tsetseC
 
-**LinkedIn:** [](https://www.linkedin.com/in/ctsetse/)
+**LinkedIn:** https://www.linkedin.com/in/ctsetse
 
 ---
 
